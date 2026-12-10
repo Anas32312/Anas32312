@@ -20,12 +20,13 @@
 <rect width="1500" height="420" fill="url(#grid)" mask="url(#gm)"/>
 <text x="110" y="128" class="m" font-size="22" fill="#67e8f9">&gt; hello, world<tspan class="cur">_</tspan></text>
 <text x="106" y="222" class="s" font-size="86" font-weight="800" letter-spacing="-2" fill="url(#name)">Anas Abusefrita</text>
-<text x="110" y="280" class="s" font-size="26"><tspan fill="#fff" font-weight="600">Full-stack developer</tspan><tspan fill="#a5b4cc" font-weight="500">  ·  AI builder  ·  Tirana, Albania</tspan></text>
+<text x="110" y="280" class="s" font-size="26"><tspan fill="#fff" font-weight="600">Software Engineer</tspan><tspan fill="#a5b4cc" font-weight="500">  ·  Researcher  ·  Founder, Kayrosco Group</tspan></text>
 <g class="m" font-size="16" fill="#cbd5e1">
-<rect x="110" y="308" width="126" height="38" rx="19" fill="#0f172a" fill-opacity="0.6" stroke="#94a3b8" stroke-opacity="0.3"/><text x="127" y="332">TypeScript</text>
-<rect x="248" y="308" width="103" height="38" rx="19" fill="#0f172a" fill-opacity="0.6" stroke="#94a3b8" stroke-opacity="0.3"/><text x="265" y="332">Next.js</text>
-<rect x="363" y="308" width="94" height="38" rx="19" fill="#0f172a" fill-opacity="0.6" stroke="#94a3b8" stroke-opacity="0.3"/><text x="380" y="332">NestJS</text>
-<rect x="469" y="308" width="52" height="38" rx="19" fill="#0f172a" fill-opacity="0.6" stroke="#94a3b8" stroke-opacity="0.3"/><text x="486" y="332">AI</text>
+<rect x="110" y="308" width="72" height="38" rx="19" fill="#0f172a" fill-opacity="0.6" stroke="#94a3b8" stroke-opacity="0.3"/><text x="127" y="332">React</text>
+<rect x="194" y="308" width="126" height="38" rx="19" fill="#0f172a" fill-opacity="0.6" stroke="#94a3b8" stroke-opacity="0.3"/><text x="211" y="332">TypeScript</text>
+<rect x="332" y="308" width="94" height="38" rx="19" fill="#0f172a" fill-opacity="0.6" stroke="#94a3b8" stroke-opacity="0.3"/><text x="349" y="332">Python</text>
+<rect x="438" y="308" width="63" height="38" rx="19" fill="#0f172a" fill-opacity="0.6" stroke="#94a3b8" stroke-opacity="0.3"/><text x="455" y="332">C++</text>
+<rect x="513" y="308" width="52" height="38" rx="19" fill="#0f172a" fill-opacity="0.6" stroke="#94a3b8" stroke-opacity="0.3"/><text x="530" y="332">AI</text>
 </g>
 <g class="fl">
 <rect x="960" y="78" width="430" height="258" rx="16" fill="#0f172a" fill-opacity="0.8" stroke="#94a3b8" stroke-opacity="0.22" filter="url(#shadow)"/>
@@ -34,9 +35,9 @@
 <g class="m" font-size="17" fill="#cbd5e1">
 <text x="982" y="156"><tspan fill="#c084fc">const</tspan> anas = {</text>
 <text x="1002" y="186"><tspan fill="#67e8f9">based</tspan>: <tspan fill="#86efac">"Tirana, AL"</tspan>,</text>
-<text x="1002" y="216"><tspan fill="#67e8f9">builds</tspan>: [<tspan fill="#86efac">"web"</tspan>, <tspan fill="#86efac">"AI"</tspan>, <tspan fill="#86efac">"tools"</tspan>],</text>
-<text x="1002" y="246"><tspan fill="#67e8f9">hackathons</tspan>: <tspan fill="#fda4af">Infinity</tspan>,</text>
-<text x="1002" y="276"><tspan fill="#67e8f9">coffee</tspan>: <tspan fill="#c084fc">true</tspan>,</text>
+<text x="1002" y="216"><tspan fill="#67e8f9">studying</tspan>: <tspan fill="#86efac">"MSc Data Science"</tspan>,</text>
+<text x="1002" y="246"><tspan fill="#67e8f9">founded</tspan>: <tspan fill="#86efac">"Kayrosco Group"</tspan>,</text>
+<text x="1002" y="276"><tspan fill="#67e8f9">hackathonWins</tspan>: <tspan fill="#fda4af">3</tspan>,</text>
 <text x="982" y="306">}; <tspan fill="#64748b">// let's build</tspan></text>
 </g>
 </g>
