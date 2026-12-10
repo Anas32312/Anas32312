@@ -61,11 +61,11 @@ I build web systems that people actually use, and I'm most excited about **appli
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Smart Tirana**](https://github.com/Anas32312/Humanity-hackthon) 🏆 | **Grand Winner.** Residents report city problems, AI analyses the photo, and city staff prioritise and fix them in one dashboard. | React · Vite · TypeScript · Ollama |
+| [**Smart Tirana**](https://github.com/Anas32312/smart-tirana) 🏆 | **Grand Winner.** Residents report city problems, AI analyses the photo, and city staff prioritise and fix them in one dashboard. | React · Vite · TypeScript · Ollama |
 | **Attendo** | Class attendance system **in active use by UNYT professors**: real-time check-ins, sessions and reporting. | React · REST API · SQL |
 | [**Albania Content Hub**](https://github.com/Anas32312/kayrosco-tool) | Collects tourism content about Albania, enriches it with AI, runs human review, and serves it to a booking site through a REST API. | NestJS · Next.js · Postgres · Redis · BullMQ |
 | [**FoundryOS**](https://github.com/Anas32312/foundryos) | Generates an editable Next.js marketing site from a template, proves it builds, and hands you a ZIP. | Next.js · Drizzle · Postgres · Docker |
-| [**NutriLens AI**](https://github.com/Anas32312/Loveapp-Hackthon) 🥉 | Top 3 at Vibe Hack. AI app that analyses recipes and ingredients for nutrition insights. | React · TypeScript · Supabase |
+| [**NutriLens AI**](https://github.com/Anas32312/nutrilens-ai) 🥉 | Top 3 at Vibe Hack. AI app that analyses recipes and ingredients for nutrition insights. | React · TypeScript · Supabase |
 | **Kung'ul scraper** | Scrapes product data and pushes it straight into the company's database (42 Tirana industry challenge). | Web scraping · Data integration |
 
 ---
